@@ -1,3 +1,3 @@
-#Welcome to the CIRENcours2015 wiki!
+#Bienvenue sur le wiki de la formation doctorale CIRENcours2015 !
 
 
